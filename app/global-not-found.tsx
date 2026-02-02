@@ -1,12 +1,11 @@
-import Link from "next/link";
-
 export default function GlobalNotFound() {
-   return (
-      <html>
-         <body>
-            <p>Not found</p>
-            <Link href="/">Go home</Link>
-         </body>
-      </html>
-   );
+  return (
+    <html lang="en">
+      <body>
+        <h1>404 – Page not found</h1>
+
+        <a href="/">Go home</a>
+      </body>
+    </html>
+  )
 }
